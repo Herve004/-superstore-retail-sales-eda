@@ -39,7 +39,9 @@ The complete analysis, Python code, visualizations, and business findings are do
 5. Run the notebook cells sequentially.
 
 ## Author
-**Herve**
+**Herve Niyogushimwa**
+**email: niyogushimwaherve@gmail.com**
+**linkedIn address: https://www.linkedin.com/in/herve-niyogushimwa-73299144a/**
 
 Aspiring Data Analyst | Information Systems Student
 
